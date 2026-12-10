@@ -254,34 +254,24 @@ function nailongSVG(size, withHat) {
         <stop offset="0" stop-color="#FFD85E"/><stop offset="1" stop-color="#FFB62E"/>
       </linearGradient>
     </defs>
-    <!-- 背刺 -->
-    <path d="M26 52 L16 34 L40 46 Z" fill="#F0A825"/>
-    <path d="M60 42 L55 22 L71 40 Z" fill="#F0A825"/>
-    <path d="M94 52 L104 34 L80 46 Z" fill="#F0A825"/>
-    <!-- 小角 -->
-    <path d="M40 32 Q34 12 48 24 Z" fill="#EF9F1E"/>
-    <path d="M80 32 Q86 12 72 24 Z" fill="#EF9F1E"/>
-    <!-- 身体 -->
-    <ellipse cx="60" cy="66" rx="42" ry="38" fill="url(#b${size}${withHat?'h':'n'})" stroke="#E09A1B" stroke-width="2.5"/>
-    <!-- 肚皮 -->
-    <ellipse cx="60" cy="81" rx="24" ry="18" fill="#FFF0BC" opacity=".92"/>
-    <!-- 脚 -->
-    <ellipse cx="44" cy="101" rx="10" ry="5.5" fill="#F0A825"/>
-    <ellipse cx="76" cy="101" rx="10" ry="5.5" fill="#F0A825"/>
-    <!-- 腮红 -->
-    <ellipse cx="31" cy="72" rx="7" ry="4.2" fill="#FF8E9E" opacity=".65"/>
-    <ellipse cx="89" cy="72" rx="7" ry="4.2" fill="#FF8E9E" opacity=".65"/>
-    <!-- 眼睛 -->
+    <!-- 参照奶龙：圆头、绿眼睛、白肚皮和举起的短爪 -->
+    <path d="M31 91 Q17 92 19 83 Q12 83 17 92 Q22 99 34 99" fill="#ffb52e"/>
+    <path d="M32 57 Q24 72 27 104 Q28 113 39 112 L47 111 Q50 109 50 104 Q60 107 70 104 Q71 111 78 111 L88 109 Q94 107 92 98 Q94 73 87 58 Z" fill="url(#b${size}${withHat?'h':'n'})"/>
+    <ellipse cx="60" cy="83" rx="19" ry="20" fill="#fff0b2" opacity=".94"/>
+    <ellipse cx="31" cy="68" rx="10" ry="13" transform="rotate(24 31 68)" fill="#ffc33c"/>
+    <ellipse cx="89" cy="68" rx="10" ry="13" transform="rotate(-24 89 68)" fill="#ffc33c"/>
+    <path d="M25 59 Q23 48 29 54 L37 60 M95 59 Q97 48 91 54 L83 60" fill="#ffc33c"/>
+    <g fill="#9c672d"><circle cx="29" cy="57" r="2"/><circle cx="34" cy="61" r="2"/><circle cx="91" cy="57" r="2"/><circle cx="86" cy="61" r="2"/>
+    <ellipse cx="34" cy="110" rx="3" ry="2"/><ellipse cx="40" cy="111" rx="3" ry="2"/><ellipse cx="46" cy="110" rx="3" ry="2"/>
+    <ellipse cx="76" cy="109" rx="3" ry="2"/><ellipse cx="82" cy="110" rx="3" ry="2"/><ellipse cx="88" cy="108" rx="3" ry="2"/></g>
+    <ellipse cx="60" cy="43" rx="36" ry="30" fill="url(#b${size}${withHat?'h':'n'})"/>
     <g class="nl-eye" style="--bl:${(3.5 + Math.random() * 3).toFixed(1)}s">
-      <ellipse cx="45" cy="60" rx="10" ry="11" fill="#fff"/>
-      <ellipse cx="75" cy="60" rx="10" ry="11" fill="#fff"/>
-      <circle cx="47" cy="61" r="5.2" fill="#33261A"/>
-      <circle cx="77" cy="61" r="5.2" fill="#33261A"/>
-      <circle cx="49" cy="58.5" r="1.9" fill="#fff"/>
-      <circle cx="79" cy="58.5" r="1.9" fill="#fff"/>
+      <ellipse cx="46" cy="39" rx="8" ry="7" fill="#fff"/><ellipse cx="74" cy="39" rx="8" ry="7" fill="#fff"/>
+      <circle cx="47" cy="40" r="5.5" fill="#4d9b30"/><circle cx="73" cy="40" r="5.5" fill="#4d9b30"/>
+      <circle cx="48" cy="41" r="3.5" fill="#172019"/><circle cx="72" cy="41" r="3.5" fill="#172019"/>
+      <circle cx="49" cy="38" r="1.5" fill="#fff"/><circle cx="73" cy="38" r="1.5" fill="#fff"/>
     </g>
-    <!-- 嘴 -->
-    <path d="M52 75 Q60 85 68 75" fill="none" stroke="#8A5410" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M57 49 Q60 51 63 49" fill="none" stroke="#b47b26" stroke-width="1.2" stroke-linecap="round"/>
     ${hat}
   </svg>`;
 }
